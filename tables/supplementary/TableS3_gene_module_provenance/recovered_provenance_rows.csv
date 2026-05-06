@@ -1,0 +1,676 @@
+"gene","source_database_or_literature","ferroptosis_redox_role","provenance_notes","recovered_from_file","recovered_gene_col","recovered_module_col","recovered_source_col","module_id"
+"AIFM2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GCH1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GCLC","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GCLM","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GPX1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GPX2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GPX4","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GSR","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GSS","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"HMOX1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"KEAP1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"NFE2L2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"PRDX1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"PRDX6","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"SLC3A2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"SLC7A11","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"SRXN1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"TXN","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"TXNRD1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"ACSL4","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"ALOX12","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"ALOX15","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"ALOX5","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"ATG5","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"ATG7","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"BACH1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"BECN1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"CARS1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"DPP4","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"GPX2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"HIF1A","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"HMGB1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"HMOX1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"LPCAT3","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"MAP1LC3A","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"NCOA4","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"NOX1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"NOX4","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"PTGS2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"SAT1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"STEAP3","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"TF","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"TFR2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"TFRC","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"TP53","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"AIFM2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"AKR1C1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"AKR1C2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"AKR1C3","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"ATF4","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"BRD4","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"CISD1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"CISD2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"FADS2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"FTH1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"FTL","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"GCH1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"GPX4","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"HSPA5","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"HSPB1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"ISCU","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"KEAP1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"LAMP2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"LONP1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"MTOR","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"MUC1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"NFE2L2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"NQO1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"SCD","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"SESN2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"SLC3A2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"SLC40A1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"SLC7A11","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"SQSTM1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"G6PD","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"GCLC","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"GCLM","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"GSR","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"GSS","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"IDH1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"ME1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"NQO1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"PGD","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"SLC3A2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"SLC7A11","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"TXNRD1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"FPN1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"FTH1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"FTL","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"FTMT","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"HAMP","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"HMOX1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"IREB2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"NCOA4","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"SLC11A2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"SLC39A14","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"SLC40A1","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"STEAP3","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"TF","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"TFR2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"TFRC","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"ACSL3","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"ACSL4","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"ALOX12","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"ALOX15","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"ALOX5","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"ALOX5AP","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"FADS2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"LPCAT3","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"PLIN2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"PLIN4","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"PTGS2","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"SCD","","","","manuscript/JMM سابمیت برای/Supp Files/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"AIFM2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"GCH1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"GCLC","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"GCLM","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"GPX1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"GPX2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"GPX4","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"GSR","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"GSS","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"HMOX1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"KEAP1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"NFE2L2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"PRDX1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"PRDX6","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"SLC3A2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"SLC7A11","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"SRXN1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"TXN","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"TXNRD1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Antioxidant_GPX4_axis"
+"ACSL4","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"ALOX12","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"ALOX15","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"ALOX5","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"ATG5","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"ATG7","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"BACH1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"BECN1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"CARS1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"DPP4","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"GPX2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"HIF1A","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"HMGB1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"HMOX1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"LPCAT3","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"MAP1LC3A","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"NCOA4","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"NOX1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"NOX4","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"PTGS2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"SAT1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"STEAP3","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"TF","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"TFR2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"TFRC","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"TP53","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Driver_core"
+"AIFM2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"AKR1C1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"AKR1C2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"AKR1C3","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"ATF4","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"BRD4","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"CISD1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"CISD2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"FADS2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"FTH1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"FTL","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"GCH1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"GPX4","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"HSPA5","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"HSPB1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"ISCU","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"KEAP1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"LAMP2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"LONP1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"MTOR","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"MUC1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"NFE2L2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"NQO1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"SCD","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"SESN2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"SLC3A2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"SLC40A1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"SLC7A11","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"SQSTM1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","FRG_Suppressor_core"
+"G6PD","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","GSH_NADPH_axis"
+"GCLC","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","GSH_NADPH_axis"
+"GCLM","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","GSH_NADPH_axis"
+"GSR","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","GSH_NADPH_axis"
+"GSS","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","GSH_NADPH_axis"
+"IDH1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","GSH_NADPH_axis"
+"ME1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","GSH_NADPH_axis"
+"NQO1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","GSH_NADPH_axis"
+"PGD","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","GSH_NADPH_axis"
+"SLC3A2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","GSH_NADPH_axis"
+"SLC7A11","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","GSH_NADPH_axis"
+"TXNRD1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","GSH_NADPH_axis"
+"FPN1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"FTH1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"FTL","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"FTMT","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"HAMP","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"HMOX1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"IREB2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"NCOA4","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"SLC11A2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"SLC39A14","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"SLC40A1","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"STEAP3","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"TF","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"TFR2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"TFRC","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Iron_Metabolism_core"
+"ACSL3","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Lipid_Peroxidation_core"
+"ACSL4","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Lipid_Peroxidation_core"
+"ALOX12","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Lipid_Peroxidation_core"
+"ALOX15","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Lipid_Peroxidation_core"
+"ALOX5","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Lipid_Peroxidation_core"
+"ALOX5AP","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Lipid_Peroxidation_core"
+"FADS2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Lipid_Peroxidation_core"
+"LPCAT3","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Lipid_Peroxidation_core"
+"PLIN2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Lipid_Peroxidation_core"
+"PLIN4","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Lipid_Peroxidation_core"
+"PTGS2","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Lipid_Peroxidation_core"
+"SCD","","","","manuscript_review/JMM_revision_pack/TableS6_module_gene_lists.csv","gene","module","","Lipid_Peroxidation_core"
+"ACSL3","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"ACSL4","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"AIFM2","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"AKR1C1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"AKR1C2","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"AKR1C3","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"ALOX12","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"ALOX15","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"ALOX5","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"ALOX5AP","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"ATF4","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"ATG5","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"ATG7","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"BACH1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"BECN1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"BRD4","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"CARS1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"CISD1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"CISD2","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"DPP4","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"FADS2","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"FTH1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"FTMT","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"G6PD","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"GCH1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"GCLC","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"GCLM","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"GPX1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"GPX2","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"GPX4","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"GSR","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"GSS","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"HAMP","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"HIF1A","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"HMGB1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"HMOX1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"HSPA5","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"HSPB1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"IDH1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"IREB2","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"ISCU","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"KEAP1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"LAMP2","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"LONP1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"LPCAT3","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"MAP1LC3A","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"ME1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"MTOR","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"MUC1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"NCOA4","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"NFE2L2","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"NOX1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"NOX4","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"NQO1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"PGD","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"PLIN2","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"PRDX1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"PRDX6","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"PTGS2","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"SAT1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"SCD","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"SESN2","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"SLC11A2","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"SLC39A14","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"SLC3A2","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"SLC40A1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"SLC7A11","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"SQSTM1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"STEAP3","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"TF","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"TFR2","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"TFRC","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"TP53","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"TXN","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"TXNRD1","","","","manuscript_review/JMM_revision_pack/TableS7_CFVI_v1_gene_loadings.csv","gene","","",
+"AIFM2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GCH1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GCLC","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GCLM","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GPX1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GPX2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GPX4","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GSR","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"GSS","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"HMOX1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"KEAP1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"NFE2L2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"PRDX1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"PRDX6","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"SLC3A2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"SLC7A11","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"SRXN1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"TXN","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"TXNRD1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Antioxidant_GPX4_axis"
+"ACSL4","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"ALOX12","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"ALOX15","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"ALOX5","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"ATG5","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"ATG7","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"BACH1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"BECN1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"CARS1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"DPP4","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"GPX2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"HIF1A","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"HMGB1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"HMOX1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"LPCAT3","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"MAP1LC3A","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"NCOA4","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"NOX1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"NOX4","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"PTGS2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"SAT1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"STEAP3","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"TF","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"TFR2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"TFRC","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"TP53","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Driver_core"
+"AIFM2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"AKR1C1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"AKR1C2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"AKR1C3","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"ATF4","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"BRD4","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"CISD1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"CISD2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"FADS2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"FTH1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"FTL","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"GCH1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"GPX4","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"HSPA5","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"HSPB1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"ISCU","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"KEAP1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"LAMP2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"LONP1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"MTOR","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"MUC1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"NFE2L2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"NQO1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"SCD","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"SESN2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"SLC3A2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"SLC40A1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"SLC7A11","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"SQSTM1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","FRG_Suppressor_core"
+"G6PD","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"GCLC","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"GCLM","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"GSR","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"GSS","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"IDH1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"ME1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"NQO1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"PGD","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"SLC3A2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"SLC7A11","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"TXNRD1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","GSH_NADPH_axis"
+"FPN1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"FTH1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"FTL","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"FTMT","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"HAMP","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"HMOX1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"IREB2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"NCOA4","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"SLC11A2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"SLC39A14","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"SLC40A1","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"STEAP3","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"TF","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"TFR2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"TFRC","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Iron_Metabolism_core"
+"ACSL3","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"ACSL4","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"ALOX12","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"ALOX15","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"ALOX5","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"ALOX5AP","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"FADS2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"LPCAT3","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"PLIN2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"PLIN4","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"PTGS2","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"SCD","","","","manuscript_review/JMM_supp_tables_final/TableS7_module_gene_lists.xlsx","gene","module","","Lipid_Peroxidation_core"
+"ACSL3","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"ACSL4","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"AIFM2","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"AKR1C1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"AKR1C2","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"AKR1C3","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"ALOX12","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"ALOX15","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"ALOX5","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"ALOX5AP","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"ATF4","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"ATG5","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"ATG7","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"BACH1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"BECN1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"BRD4","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"CARS1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"CISD1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"CISD2","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"DPP4","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"FADS2","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"FTH1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"FTMT","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"G6PD","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"GCH1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"GCLC","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"GCLM","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"GPX1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"GPX2","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"GPX4","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"GSR","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"GSS","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"HAMP","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"HIF1A","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"HMGB1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"HMOX1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"HSPA5","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"HSPB1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"IDH1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"IREB2","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"ISCU","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"KEAP1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"LAMP2","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"LONP1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"LPCAT3","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"MAP1LC3A","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"ME1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"MTOR","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"MUC1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"NCOA4","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"NFE2L2","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"NOX1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"NOX4","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"NQO1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"PGD","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"PLIN2","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"PRDX1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"PRDX6","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"PTGS2","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"SAT1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"SCD","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"SESN2","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"SLC11A2","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"SLC39A14","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"SLC3A2","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"SLC40A1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"SLC7A11","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"SQSTM1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"STEAP3","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"TF","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"TFR2","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"TFRC","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"TP53","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"TXN","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"TXNRD1","data_processed/bulk/CFVI_v1_model_GSE279135.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"ACSL4","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"LPCAT3","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"ALOX15","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"ALOX12","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"ALOX5","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"TFRC","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"TFR2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"TF","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"NCOA4","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"STEAP3","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"DPP4","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"CARS1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"SAT1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"BACH1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"TP53","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"HMOX1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"HIF1A","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"HMGB1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"NOX1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"NOX4","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"BECN1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"ATG5","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"ATG7","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"MAP1LC3A","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"GPX2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"PTGS2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"GPX4","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"SLC7A11","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"SLC3A2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"FTH1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"FTL","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"SLC40A1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"HSPB1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"NFE2L2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"KEAP1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"CISD1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"CISD2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"AIFM2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"GCH1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"HSPA5","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"AKR1C1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"AKR1C2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"AKR1C3","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"FADS2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"SCD","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"LAMP2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"SESN2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"ATF4","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"MTOR","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"MUC1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"BRD4","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"NQO1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"ISCU","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"SQSTM1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"LONP1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"TFRC","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"TFR2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"TF","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"FTH1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"FTL","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"FTMT","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"SLC40A1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"HMOX1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"HAMP","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"SLC11A2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"SLC39A14","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"STEAP3","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"NCOA4","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"IREB2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"FPN1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"GPX4","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"GPX1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"GPX2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"GSR","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"GCLC","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"GCLM","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"GSS","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"SLC7A11","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"SLC3A2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"PRDX1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"PRDX6","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"TXNRD1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"TXN","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"SRXN1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"NFE2L2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"KEAP1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"HMOX1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"AIFM2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"GCH1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"ACSL4","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"ACSL3","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"LPCAT3","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"ALOX15","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"ALOX12","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"ALOX5","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"ALOX5AP","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"PTGS2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"FADS2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"SCD","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"PLIN2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"PLIN4","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"GCLC","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","GSH_NADPH_axis"
+"GCLM","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","GSH_NADPH_axis"
+"GSS","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","GSH_NADPH_axis"
+"GSR","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","GSH_NADPH_axis"
+"SLC7A11","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","GSH_NADPH_axis"
+"SLC3A2","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","GSH_NADPH_axis"
+"G6PD","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","GSH_NADPH_axis"
+"PGD","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","GSH_NADPH_axis"
+"ME1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","GSH_NADPH_axis"
+"IDH1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","GSH_NADPH_axis"
+"NQO1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","GSH_NADPH_axis"
+"TXNRD1","data_raw/gene_sets/ferroptosis_redox_genesets_core.rds","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","GSH_NADPH_axis"
+"ACSL4","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"LPCAT3","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"NCOA4","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"ALOX5","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"ALOX12","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"ALOX15","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"NOX1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"NOX4","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"TFRC","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"SLC39A14","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"STEAP3","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"SAT1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"TFR2","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"CARS1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"CISD1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Driver_core"
+"GPX4","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"SLC7A11","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"SLC3A2","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"AIFM2","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"GCH1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"HSPB1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"HMOX1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"NQO1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"NFE2L2","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"KEAP1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"MTOR","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"FTH1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"FTL","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","FRG_Suppressor_core"
+"PTGS2","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"ATF4","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"SLC7A11","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"HMOX1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"FTH1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"FTL","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"ALOX5","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"ALOX15","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source",
+"TFRC","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"TFR2","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"TF","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"SLC11A2","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"SLC40A1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"FTH1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"FTL","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"HAMP","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"SLC39A14","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"STEAP3","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Iron_Metabolism_core"
+"ACSL4","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"LPCAT3","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"ALOX5","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"ALOX12","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"ALOX15","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"NOX1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"NOX4","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"PTGS2","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"SCD","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"FADS2","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Lipid_Peroxidation_core"
+"GPX4","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"GPX1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"GPX2","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"GCLC","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"GCLM","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"GSS","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"GSR","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"SLC7A11","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"SLC3A2","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"NFE2L2","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"KEAP1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"PRDX1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"PRDX6","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"TXN","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"TXNRD1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"AIFM2","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"
+"GCH1","data_raw/gene_sets/ferroptosis_redox.gmt","","","manuscript_review/upgrade_audit/scRNA_feasibility/01_cfvi_module_gene_requirements.csv","gene","module","source","Antioxidant_GPX4_axis"

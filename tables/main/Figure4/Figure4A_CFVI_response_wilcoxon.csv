@@ -1,0 +1,3 @@
+"cohort","n_responder","n_nonresponder","wilcoxon_p","p_label"
+"GSE14671",41,18,0.154453177865887,"P = 0.154"
+"GSE2535",16,12,0.07388616616611,"P = 0.074"

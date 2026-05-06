@@ -1,0 +1,3 @@
+"cohort","claim_gate","n_strong_group_adjusted","n_nominal_group_adjusted","n_raw_only_state_driven_possible"
+"GSE279135","strong_group_adjusted_coupling=60",60,0,0
+"GSE33075","weak_or_no_coupling=31; strong_group_adjusted_coupling=20; nominal_group_adjusted_coupling=5; raw_deoverlapped_only_state_driven_possible=4",20,5,4

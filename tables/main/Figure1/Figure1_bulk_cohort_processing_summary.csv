@@ -1,0 +1,3 @@
+"cohort","object_class","assay_used","n_genes_raw","n_genes_collapsed","n_samples","groups_detected","cfvi_source"
+"GSE279135","SummarizedExperiment","expr",20256,20256,168,"CML_Dx; CML_12M_TKI; CTRL","colData:CFVI_v1_z"
+"GSE33075","SummarizedExperiment","expr",45782,45780,27,"CML_Dx; CML_1M_IM; CTRL","colData:CFVI_v1_z"

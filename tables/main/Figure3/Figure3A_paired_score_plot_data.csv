@@ -1,0 +1,81 @@
+"patient_id","fraction_label","score_name","score_value"
+"CML2","Lin-/CD34+","CFVI-like mean score",0.179163846215409
+"CML2","Lin-/CD34+/CD38-","CFVI-like mean score",0.142893819699509
+"CML3","Lin-/CD34+","CFVI-like mean score",0.166050375339786
+"CML3","Lin-/CD34+/CD38-","CFVI-like mean score",-0.484835025663646
+"CML4","Lin-/CD34+","CFVI-like mean score",0.221354904455412
+"CML4","Lin-/CD34+/CD38-","CFVI-like mean score",-0.424087708517065
+"CML5","Lin-/CD34+","CFVI-like mean score",0.132612510460568
+"CML5","Lin-/CD34+/CD38-","CFVI-like mean score",-0.0929870332914563
+"CML6","Lin-/CD34+","CFVI-like mean score",0.134044385861037
+"CML6","Lin-/CD34+/CD38-","CFVI-like mean score",-0.442243221649242
+"CML7","Lin-/CD34+","CFVI-like mean score",0.123347154473881
+"CML7","Lin-/CD34+/CD38-","CFVI-like mean score",-0.0998481202974112
+"CML8","Lin-/CD34+","CFVI-like mean score",0.362185999220183
+"CML8","Lin-/CD34+/CD38-","CFVI-like mean score",-0.145363499219673
+"CML9","Lin-/CD34+","CFVI-like mean score",0.475120626732609
+"CML9","Lin-/CD34+/CD38-","CFVI-like mean score",-0.489665499862807
+"CML2","Lin-/CD34+","Iron metabolism",0.328187948020012
+"CML2","Lin-/CD34+/CD38-","Iron metabolism",0.114394480231787
+"CML3","Lin-/CD34+","Iron metabolism",0.263540783084303
+"CML3","Lin-/CD34+/CD38-","Iron metabolism",-0.430651392914092
+"CML4","Lin-/CD34+","Iron metabolism",0.592839779603737
+"CML4","Lin-/CD34+/CD38-","Iron metabolism",-0.206723041811152
+"CML5","Lin-/CD34+","Iron metabolism",0.196287389168686
+"CML5","Lin-/CD34+/CD38-","Iron metabolism",-0.505201239309884
+"CML6","Lin-/CD34+","Iron metabolism",0.48108230764676
+"CML6","Lin-/CD34+/CD38-","Iron metabolism",-0.540859766708917
+"CML7","Lin-/CD34+","Iron metabolism",0.30471377481573
+"CML7","Lin-/CD34+/CD38-","Iron metabolism",-0.42805312256101
+"CML8","Lin-/CD34+","Iron metabolism",0.178871609542242
+"CML8","Lin-/CD34+/CD38-","Iron metabolism",-0.977018175123691
+"CML9","Lin-/CD34+","Iron metabolism",0.572314514126568
+"CML9","Lin-/CD34+/CD38-","Iron metabolism",-0.246375906429421
+"CML2","Lin-/CD34+","GPX4 antioxidant",0.288888852621612
+"CML2","Lin-/CD34+/CD38-","GPX4 antioxidant",0.377449496783653
+"CML3","Lin-/CD34+","GPX4 antioxidant",0.000747550187257558
+"CML3","Lin-/CD34+/CD38-","GPX4 antioxidant",-0.371306441874457
+"CML4","Lin-/CD34+","GPX4 antioxidant",0.0371202680331671
+"CML4","Lin-/CD34+/CD38-","GPX4 antioxidant",-0.776271489918938
+"CML5","Lin-/CD34+","GPX4 antioxidant",0.352209448413057
+"CML5","Lin-/CD34+/CD38-","GPX4 antioxidant",0.140788481003696
+"CML6","Lin-/CD34+","GPX4 antioxidant",0.279315986519187
+"CML6","Lin-/CD34+/CD38-","GPX4 antioxidant",-0.166012610172864
+"CML7","Lin-/CD34+","GPX4 antioxidant",0.340317787688618
+"CML7","Lin-/CD34+/CD38-","GPX4 antioxidant",0.0804062424031546
+"CML8","Lin-/CD34+","GPX4 antioxidant",0.483625738906002
+"CML8","Lin-/CD34+/CD38-","GPX4 antioxidant",-0.141141222011368
+"CML9","Lin-/CD34+","GPX4 antioxidant",0.154187475288773
+"CML9","Lin-/CD34+/CD38-","GPX4 antioxidant",-1.15260700812154
+"CML2","Lin-/CD34+","Lipid peroxidation",0.280797063515034
+"CML2","Lin-/CD34+/CD38-","Lipid peroxidation",-0.00831623195123253
+"CML3","Lin-/CD34+","Lipid peroxidation",0.302754946963918
+"CML3","Lin-/CD34+/CD38-","Lipid peroxidation",-0.418961197600348
+"CML4","Lin-/CD34+","Lipid peroxidation",0.135029903825371
+"CML4","Lin-/CD34+/CD38-","Lipid peroxidation",-0.44545767236659
+"CML5","Lin-/CD34+","Lipid peroxidation",0.157252141886047
+"CML5","Lin-/CD34+/CD38-","Lipid peroxidation",-0.202177198032633
+"CML6","Lin-/CD34+","Lipid peroxidation",0.042830094057358
+"CML6","Lin-/CD34+/CD38-","Lipid peroxidation",-0.877440765250571
+"CML7","Lin-/CD34+","Lipid peroxidation",0.252962992811916
+"CML7","Lin-/CD34+/CD38-","Lipid peroxidation",-0.27035165460637
+"CML8","Lin-/CD34+","Lipid peroxidation",0.362052866574097
+"CML8","Lin-/CD34+/CD38-","Lipid peroxidation",-0.307982695487012
+"CML9","Lin-/CD34+","Lipid peroxidation",0.594129602158446
+"CML9","Lin-/CD34+/CD38-","Lipid peroxidation",-0.270690617830091
+"CML2","Lin-/CD34+","GSH/NADPH",0.23961908033255
+"CML2","Lin-/CD34+/CD38-","GSH/NADPH",0.323781629618942
+"CML3","Lin-/CD34+","GSH/NADPH",0.0643025357823631
+"CML3","Lin-/CD34+/CD38-","GSH/NADPH",-0.485816131554949
+"CML4","Lin-/CD34+","GSH/NADPH",0.0437448689877542
+"CML4","Lin-/CD34+/CD38-","GSH/NADPH",-0.846567766889644
+"CML5","Lin-/CD34+","GSH/NADPH",0.382890076932117
+"CML5","Lin-/CD34+/CD38-","GSH/NADPH",0.244708497620932
+"CML6","Lin-/CD34+","GSH/NADPH",0.294317737064365
+"CML6","Lin-/CD34+/CD38-","GSH/NADPH",-0.598885049560448
+"CML7","Lin-/CD34+","GSH/NADPH",0.0265528129647229
+"CML7","Lin-/CD34+/CD38-","GSH/NADPH",-0.0279603634725561
+"CML8","Lin-/CD34+","GSH/NADPH",0.602260619509841
+"CML8","Lin-/CD34+/CD38-","GSH/NADPH",0.194049502617791
+"CML9","Lin-/CD34+","GSH/NADPH",0.342207791407505
+"CML9","Lin-/CD34+/CD38-","GSH/NADPH",-1.17165764636925

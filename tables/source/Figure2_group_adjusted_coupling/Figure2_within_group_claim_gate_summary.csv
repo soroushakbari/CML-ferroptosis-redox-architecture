@@ -1,0 +1,7 @@
+"cohort","locked_group","within_group_gate"
+"GSE279135","CML_12M_TKI","within_group_fdr_supported=60"
+"GSE33075","CML_1M_IM","not_supported_or_not_testable=49; within_group_nominal_supported=10; within_group_fdr_supported=1"
+"GSE279135","CML_Dx","within_group_fdr_supported=60"
+"GSE33075","CML_Dx","not_supported_or_not_testable=58; within_group_nominal_supported=2"
+"GSE279135","CTRL","not_supported_or_not_testable=54; within_group_nominal_supported=6"
+"GSE33075","CTRL","not_supported_or_not_testable=48; within_group_fdr_supported=7; within_group_nominal_supported=5"

@@ -1,0 +1,8 @@
+"item","value"
+"curated_pairs_tested","120"
+"strong_group_adjusted_coupling_rows","80"
+"nominal_group_adjusted_coupling_rows","5"
+"raw_deoverlapped_only_state_driven_possible_rows","4"
+"weak_or_no_coupling_rows","31"
+"recommendation","KEEP_FIGURE2C_AS_MAIN_GROUP_ADJUSTED_COUPLING_PANEL"
+"allowed_claim","de-overlapped and group-adjusted program-module coupling"

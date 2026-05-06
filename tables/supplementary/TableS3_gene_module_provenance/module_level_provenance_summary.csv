@@ -1,0 +1,7 @@
+"module_id","module_label","n_missing_source_provenance","n_rows","n_present_source_provenance","pct_present_source_provenance"
+"FRG_Driver_core","FRG driver",0,26,26,100
+"FRG_Suppressor_core","FRG suppressor",0,29,29,100
+"Antioxidant_GPX4_axis","GPX4 antioxidant",0,19,19,100
+"GSH_NADPH_axis","GSH/NADPH",0,12,12,100
+"Iron_Metabolism_core","Iron metabolism",0,15,15,100
+"Lipid_Peroxidation_core","Lipid peroxidation",0,12,12,100

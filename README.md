@@ -39,10 +39,7 @@ This study uses public datasets from GEO and CMap/LINCS/CLUE. Raw public dataset
 
 The full project included internal audit and manuscript-drafting scripts that are not part of this public repository. This clean package contains only public-facing analysis scripts, final source tables, final figures, and reproducibility documentation. Some scripts require manually downloaded public files, particularly single-cell archives and CLUE result archives.
 
-## Citation
-
-Zenodo DOI: `[ZENODO_DOI_PENDING]`
 
 ## Contact
 
-To be completed before public release.
+a.soroushakbari@gmail.com

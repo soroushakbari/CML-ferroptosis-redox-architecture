@@ -1,0 +1,3 @@
+dataset_id,geo_accession,source,platform_id,platform_name,experimental_focus,n_samples,groups,tki_context,notes
+GSE290959,GSE290959,GEO,GPL24676,Illumina NovaSeq 6000,Plasma exosomal miRNA profiling in IM-resistant vs IM-sensitive CML,6,Imatinib-sensitive CML (n=3); Imatinib-resistant CML (n=3),Imatinib,RNA-seq based exosomal miRNA; candidates for CFVI-linked exosomal regulators
+GSE75389,GSE75389,GEO,GPL13987,Taqman Array Human microRNA A Card v2.0,Exosomal miRNA in CML patients with sustained UMRD after imatinib discontinuation vs controls,6,STOP-IM CML with sustained UMRD; healthy volunteers (exact n per group as in GEO),Imatinib discontinuation (TFR context),qPCR array-based exosomal miRNA; used to explore ferroptosis-related TFR signatures

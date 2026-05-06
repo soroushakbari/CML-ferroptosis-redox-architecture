@@ -1,0 +1,3 @@
+dataset_id,geo_accession,source,platform_id,platform_name,experimental_focus,n_samples,n_cells_approx,conditions,cell_compartment,notes
+GSE76312,GSE76312,GEO,GPL11154;GPL20301,Illumina HiSeq 2000/4000 (Smart-seq2),Single-cell transcriptomics of Lin-CD34+CD38- CML stem cells vs normal donors,2289,2289,CML vs normal; BCR-ABL+ vs BCR-ABL- across disease course,BM Lin-CD34+CD38- (LSC/HSC),Core scRNA dataset to project CFVI and ferroptosis programs to single cells
+GSE247827,GSE247827,GEO,GPL20301,Illumina HiSeq 4000,Single-cell RNA-seq of primary CD34+CD38- CML cells under fluphenazine/nilotinib,4,NA,CML 339: FLU; NIL; FLU+NIL; no-drug control,CD34+CD38- primary CML cells in vitro,Drug-perturbation scRNA-seq; used for ferroptosis/redox state shifts under TKIs

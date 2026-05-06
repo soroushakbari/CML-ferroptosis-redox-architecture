@@ -1,0 +1,60 @@
+title,geo_accession,status,submission_date,last_update_date,type,channel_count,source_name_ch1
+Training Set NonResponder 1,GSM366179,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Training Set NonResponder 2,GSM366180,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Training Set NonResponder 3,GSM366181,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Training Set NonResponder 4,GSM366182,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Training Set NonResponder 5,GSM366183,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Training Set NonResponder 6,GSM366184,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Training Set NonResponder 7,GSM366185,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Training Set NonResponder 8,GSM366186,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Training Set NonResponder 9,GSM366187,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Training Set NonResponder 10,GSM366188,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Training Set NonResponder 11,GSM366189,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Training Set NonResponder 12,GSM366190,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Training Set Responder 1,GSM366191,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 2,GSM366192,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 3,GSM366193,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 4,GSM366194,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 5,GSM366195,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 6,GSM366196,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 7,GSM366197,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 8,GSM366198,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 9,GSM366199,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 10,GSM366200,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 11,GSM366201,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 12,GSM366202,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 13,GSM366203,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 14,GSM366204,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 15,GSM366205,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 16,GSM366206,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 17,GSM366207,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 18,GSM366208,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 19,GSM366209,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 20,GSM366210,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 21,GSM366211,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 22,GSM366212,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 23,GSM366213,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Training Set Responder 24,GSM366214,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set NonResponder 1,GSM366215,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Validation Set NonResponder 2,GSM366216,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Validation Set NonResponder 3,GSM366217,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Validation Set NonResponder 4,GSM366218,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Validation Set NonResponder 5,GSM366219,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Validation Set NonResponder 6,GSM366220,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with >65% Ph-positive metaphases after 12 months of imatinib therapy
+Validation Set Responder 1,GSM366221,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 2,GSM366222,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 3,GSM366223,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 4,GSM366224,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 5,GSM366225,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 6,GSM366226,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 7,GSM366227,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 8,GSM366228,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 9,GSM366229,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 10,GSM366230,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 11,GSM366231,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 12,GSM366232,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 13,GSM366233,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 14,GSM366234,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 15,GSM366235,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 16,GSM366236,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy
+Validation Set Responder 17,GSM366237,Public on Jan 01 2010,Feb 02 2009,Aug 28 2018,RNA,1,CML patient with a complete cytogenetic response (CCyR)  after 12 months of imatinib therapy

@@ -1,0 +1,19 @@
+title,geo_accession,status,submission_date,last_update_date,type,channel_count,source_name_ch1
+normal CD34+/CD38+ donor 1,GSM4121210,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,normal bone marrow
+normal CD34+/CD38- donor 1,GSM4121211,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,normal bone marrow
+CML CD34+/CD38- donor 1,GSM4121212,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,CML leukaphersis sample
+CML CD34+/CD38+ donor 1,GSM4121213,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,CML leukaphersis sample
+CML CD34+/CD38- donor 2,GSM4121214,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,CML leukaphersis sample
+CML CD34+/CD38+ donor 2,GSM4121215,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,CML leukaphersis sample
+CML CD34+/CD38- donor 3,GSM4121216,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,CML leukaphersis sample
+CML CD34+/CD38+ donor 3,GSM4121217,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,CML leukaphersis sample
+normal CD34+/CD38- donor 2,GSM4121218,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,normal bone marrow
+normal CD34+/CD38+ donor 2,GSM4121219,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,normal bone marrow
+normal CD34+/CD38- donor 3,GSM4121220,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,normal bone marrow
+normal CD34+/CD38+ donor 3,GSM4121221,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,normal bone marrow
+AML CD34+/CD38- donor 1,GSM4121222,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,AML bone marrow
+AML CD34+/CD38+ donor 1,GSM4121223,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,AML bone marrow
+AML CD34+/CD38- donor 2,GSM4121224,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,AML bone marrow
+AML CD34+/CD38+ donor 2,GSM4121225,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,AML bone marrow
+AML CD34+/CD38- donor 3,GSM4121226,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,AML bone marrow
+AML CD34+/CD38+ donor 3,GSM4121227,Public on Sep 21 2020,Oct 15 2019,Sep 21 2020,RNA,1,AML bone marrow
